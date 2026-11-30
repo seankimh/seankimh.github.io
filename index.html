@@ -1,167 +1,133 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#0b1014" />
-  <meta name="description" content="Sean Kim is a software engineer and game developer studying Computer Science and Game Design at NYU. Explore his projects in AI, automation, full-stack development, and games." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Sean Kim — Software Engineer & Game Developer" />
-  <meta property="og:description" content="Software, AI, and interactive experiences. Selected work and experience from Sean Kim." />
-  <meta property="og:url" content="https://seankimh.github.io/" />
-  <meta property="og:image" content="https://seankimh.github.io/assets/og-cover.svg" />
-  <meta name="color-scheme" content="dark" />
-  <title>Sean Kim — Software Engineer & Game Developer</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <link rel="stylesheet" href="styles.css" />
-  <script src="script.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Sean Kim — software engineer and game developer at NYU. Selected projects in software, artificial intelligence, automation, and game development.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sean Kim | Software Engineer & Creative Developer">
+  <meta property="og:description" content="Engineering with a creative edge. Explore my software, AI, and game development work.">
+  <meta property="og:image" content="https://seankimh.github.io/assets/og-cover.svg">
+  <meta property="og:url" content="https://seankimh.github.io/">
+  <title>Sean Kim — Software Engineer & Creative Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
-
+  <div class="page-glow" aria-hidden="true"></div>
   <header class="site-header" id="top">
-    <div class="shell nav-shell">
-      <a href="#top" class="wordmark" aria-label="Sean Kim home"><span class="wordmark-mark">SK</span><span class="wordmark-dot">.</span></a>
-      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Sean Kim, home"><span class="brand-symbol">S<span>/</span>K</span><span class="brand-caption">SEAN KIM <b>©26</b></span></a>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main menu">
+        <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a>
       </nav>
-      <div class="header-actions">
-        <a href="assets/Sean_Kim_Resume.pdf" class="resume-link" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
-        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button>
+      <div class="nav-actions">
+        <button class="theme-button" type="button" id="theme-toggle" aria-label="Switch to light theme" title="Switch theme">
+          <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 15.3A8.5 8.5 0 0 1 8.7 3.7 8.5 8.5 0 1 0 20.3 15.3Z"/></svg>
+          <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        <a class="nav-resume" href="assets/Sean_Kim_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
+        <button type="button" class="menu-button" id="menu-button" aria-label="Open menu" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span></button>
       </div>
     </div>
   </header>
-
   <main id="main">
-    <section class="hero shell" aria-labelledby="hero-heading">
-      <div class="hero-content">
-        <p class="eyebrow"><span class="status-dot"></span> HI, I'M SEAN KIM <span class="eyebrow-tail">/ ENGINEER & CREATOR</span></p>
-        <h1 id="hero-heading">Building with<br /><span class="h1-soft">code, curiosity,</span><br />and <em>creativity.</em></h1>
-        <p class="hero-sub">I'm a Computer Science and Game Design student at NYU, building thoughtful products across <strong>software engineering</strong>, <strong>AI</strong>, and <strong>interactive experiences</strong>.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
-          <a class="button button-quiet" href="https://github.com/seankimh" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="availability-pulse"></span> AVAILABLE FOR 2027 OPPORTUNITIES <span class="eyebrow-arrow">↗</span></div>
+        <p class="hero-index">PORTFOLIO <span>/</span> 2026 — 2027</p>
+        <h1 id="hero-title">Engineering<br>with a <span class="gradient-text">creative<br class="desktop-only"> edge<span class="hero-period">.</span></span></h1>
+        <p class="hero-description">I'm <strong>Sean Kim</strong> — a computer science and game design student at NYU. I build useful software, experiment with AI, and turn ambitious ideas into interactive experiences.</p>
+        <div class="hero-buttons"><a class="button primary-button" href="#projects">Explore selected work <span aria-hidden="true">↗</span></a><a class="button text-button" href="https://github.com/seankimh" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-footer"><span><i class="small-spark" aria-hidden="true">✳</i> NEW YORK CITY</span><span class="hero-separator"></span><span>NYU · CLASS OF '27</span><span class="hero-separator"></span><span>ENGINEER + CREATOR</span></div>
+      </div>
+      <div class="studio-wrapper">
+        <div class="studio-shell" id="studio-shell">
+          <div class="studio-topbar"><span class="studio-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>SEAN'S INTERACTIVE STUDIO</span><span class="studio-id">EXPLORER_01</span></div>
+          <div class="studio-stage" id="studio-stage">
+            <div class="stage-grid" aria-hidden="true"></div>
+            <div class="orbit-circle orbit-outer" aria-hidden="true"></div><div class="orbit-circle orbit-inner" aria-hidden="true"></div>
+            <svg class="stage-lines" viewBox="0 0 560 440" aria-hidden="true" preserveAspectRatio="none"><path d="M280 210 L112 113"/><path d="M280 210 L448 181"/><path d="M280 210 L150 342"/><circle cx="280" cy="210" r="4"/></svg>
+            <div class="core-halo" aria-hidden="true"></div>
+            <div class="core-unit" aria-hidden="true"><span class="core-label">CREATIVE ENGINEERING</span><span class="core-icon">&lt;<i>/</i>&gt;</span><span class="core-caption">BUILD <b>•</b> TEST <b>•</b> PLAY</span><span class="core-pip pip-one"></span><span class="core-pip pip-two"></span><span class="core-pip pip-three"></span><span class="core-pip pip-four"></span></div>
+            <button type="button" class="orbit-node node-software is-selected" data-studio="software" aria-pressed="true"><span class="node-symbol">⌘</span><span class="node-copy"><b>01 / SOFTWARE</b><small>Systems & products</small></span><span class="node-arrow">↗</span></button>
+            <button type="button" class="orbit-node node-ai" data-studio="ai" aria-pressed="false"><span class="node-symbol">✳</span><span class="node-copy"><b>02 / AI</b><small>Intelligent tools</small></span><span class="node-arrow">↗</span></button>
+            <button type="button" class="orbit-node node-game" data-studio="games" aria-pressed="false"><span class="node-symbol">◈</span><span class="node-copy"><b>03 / GAMES</b><small>Interactive worlds</small></span><span class="node-arrow">↗</span></button>
+            <span class="stage-coordinate top-coordinate" aria-hidden="true">X: 040.71 / Y: 074.00</span><span class="stage-coordinate bottom-coordinate" aria-hidden="true">MOVE / SELECT A MODULE</span>
+          </div>
+          <div class="studio-readout" aria-live="polite"><span class="readout-icon" id="readout-icon">⌘</span><div><span class="readout-overline">ACTIVE MODULE <span id="readout-number">/ 01</span></span><strong id="readout-title">Software that solves real problems.</strong><p id="readout-description">From full-stack tools to enterprise automation.</p></div><span class="readout-signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
         </div>
-        <div class="hero-meta"><span class="meta-icon" aria-hidden="true">✳</span> NYU '27 <span class="meta-divider"></span> NEW YORK, NY <span class="meta-divider"></span> OPEN TO 2027 OPPORTUNITIES</div>
-      </div>
-      <div class="hero-art" aria-label="Visual representing software engineering, AI, and game development">
-        <div class="art-grid"></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
-        <div class="orbit-glow"></div>
-        <div class="art-center"><span class="art-center-top">BUILD / EXPERIMENT / PLAY</span><span class="art-symbol">&lt;/&gt;</span><span class="art-center-bottom">IDEAS → INTERACTIONS</span></div>
-        <div class="art-float float-top"><span class="float-pip"></span> 01 / SOFTWARE</div>
-        <div class="art-float float-right">02 / AI + AUTOMATION <span class="float-spark">✦</span></div>
-        <div class="art-float float-bottom"><span class="float-game">▣</span> 03 / GAME SYSTEMS</div>
-        <span class="corner-code code-one">{ 001 }</span><span class="corner-code code-two">// always building</span>
+        <p class="studio-help">↳ Select a module to explore what I build</p>
       </div>
     </section>
 
-    <section class="proof-strip" aria-label="Quick details">
-      <div class="shell proof-inner">
-        <div class="proof-item"><span class="proof-label">EDUCATION</span><span class="proof-value">NYU · CS + Game Design</span></div>
-        <div class="proof-item"><span class="proof-label">EXPERIENCE</span><span class="proof-value">Automation · AI · Product</span></div>
-        <div class="proof-item"><span class="proof-label">FOCUS</span><span class="proof-value">Software built to be used</span></div>
-      </div>
-    </section>
+    <div class="focus-band" aria-label="Areas of focus"><div class="container focus-inner"><span>WHAT I WORK ON</span><span class="focus-line"></span><div>01 <strong>SOFTWARE ENGINEERING</strong></div><span class="focus-symbol">✳</span><div>02 <strong>AI + AUTOMATION</strong></div><span class="focus-symbol">✳</span><div>03 <strong>GAME SYSTEMS</strong></div></div></div>
 
-    <section class="section shell work-section" id="work" aria-labelledby="work-heading">
-      <div class="section-intro reveal">
-        <div class="section-label"><span class="section-number">01</span><span class="rule"></span> SELECTED WORK</div>
-        <div class="section-heading-row"><h2 id="work-heading">Things I've <em>built.</em></h2><p>A selection of products, experiments, and playable experiences—each with a different problem to solve.</p></div>
-      </div>
-      <div class="project-filters reveal" role="group" aria-label="Filter projects">
-        <button class="filter-button is-active" data-filter="all" aria-pressed="true">All projects <span>04</span></button>
-        <button class="filter-button" data-filter="software" aria-pressed="false">Software / AI</button>
-        <button class="filter-button" data-filter="games" aria-pressed="false">Games / Interactive</button>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card project-feature reveal" data-category="software">
-          <div class="project-visual market-visual">
-            <div class="visual-topline"><span class="tiny-dot"></span> MARKETMIND / INTERFACE PREVIEW</div>
-            <div class="market-window">
-              <div class="market-window-top"><div><span class="ui-muted">MARKET OVERVIEW</span><div class="market-ticker">MarketMind<span class="ticker-symbol">AI</span></div></div><span class="live-pill"><i></i> ANALYTICS</span></div>
-              <div class="market-numbers"><span>MARKET DATA</span><strong>$184.72</strong><em>↗ +2.38%</em></div>
-              <svg viewBox="0 0 480 170" class="market-graph" role="img" aria-label="Illustrative upward-trending chart">
-                <defs><linearGradient id="graphFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b7fb79" stop-opacity=".27"/><stop offset="1" stop-color="#b7fb79" stop-opacity="0"/></linearGradient></defs>
-                <path d="M0 160H480M0 110H480M0 60H480M0 10H480" stroke="#ffffff" stroke-opacity=".10" stroke-dasharray="4 6" />
-                <path d="M0 144 L30 132 L60 138 L90 113 L115 121 L145 102 L176 113 L213 75 L240 89 L272 58 L307 74 L339 53 L370 63 L402 26 L433 38 L480 6 L480 170 L0 170Z" fill="url(#graphFill)" />
-                <polyline points="0,144 30,132 60,138 90,113 115,121 145,102 176,113 213,75 240,89 272,58 307,74 339,53 370,63 402,26 433,38 480,6" fill="none" stroke="#b7fb79" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-                <circle cx="480" cy="6" r="5" fill="#b7fb79"/>
-              </svg>
-              <div class="market-ai-note"><span class="ai-spark">✳</span><span>AI insight generated <b>↗</b></span></div>
-            </div>
-            <span class="visual-index">001 / DATA + AI</span>
+    <section class="section container projects-section" id="projects" aria-labelledby="projects-heading">
+      <div class="section-kicker reveal"><span class="section-count">01 / WORK</span><span class="kicker-rule"></span><span>HANDPICKED PROJECTS</span></div>
+      <div class="section-heading reveal"><div><h2 id="projects-heading">Selected <span class="serif-em">work.</span></h2><p>A collection of things I've designed, developed, and shipped across software, AI, and games.</p></div><span class="heading-aside">FOUR PROJECTS <span>↘</span><small>DIFFERENT CHALLENGES, SAME CURIOSITY</small></span></div>
+      <div class="filter-bar reveal" role="group" aria-label="Filter projects"><div class="filter-buttons"><button type="button" class="project-filter active" data-filter="all" aria-pressed="true">All work <span>04</span></button><button type="button" class="project-filter" data-filter="software" aria-pressed="false">Software / AI</button><button type="button" class="project-filter" data-filter="games" aria-pressed="false">Games / Creative</button></div><span class="filter-caption" id="filter-caption" aria-live="polite">Showing 4 projects</span></div>
+      <div class="projects-grid">
+        <article class="project-card reveal" data-category="software" tabindex="-1">
+          <div class="card-visual market-visual" data-tilt>
+            <div class="visual-heading"><span><i class="visual-led"></i> MARKETMIND / DATA LAB</span><span>01 / 04</span></div>
+            <div class="market-dashboard">
+              <div class="dashboard-header"><span>MARKET INTELLIGENCE</span><span class="dashboard-stars">✳ &nbsp; AI ASSISTED</span></div>
+              <div class="dashboard-value"><span id="market-number">$184.72</span><span class="dashboard-badge" id="market-change">↗ +2.38%</span></div>
+              <div class="dashboard-controls"><span id="market-period">Illustrative performance / 1M</span><div class="range-switch" role="group" aria-label="Chart timeframe"><button type="button" data-range="week" aria-pressed="false">1W</button><button type="button" data-range="month" class="selected" aria-pressed="true">1M</button><button type="button" data-range="year" aria-pressed="false">1Y</button></div></div>
+              <svg class="demo-chart" viewBox="0 0 520 176" role="img" aria-label="Illustrative market chart with adjustable time period" preserveAspectRatio="none"><defs><linearGradient id="area-grad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#82e6c4" stop-opacity=".28"/><stop offset="1" stop-color="#82e6c4" stop-opacity="0"/></linearGradient></defs><g class="chart-grid"><path d="M0 32H520 M0 80H520 M0 128H520 M0 174H520"/></g><polygon id="market-area" points="0,155 32,148 65,156 95,132 120,138 152,116 185,122 220,83 250,92 284,70 316,84 348,53 375,65 408,39 440,49 470,24 520,11 520,176 0,176" fill="url(#area-grad)"/><polyline id="market-line" points="0,155 32,148 65,156 95,132 120,138 152,116 185,122 220,83 250,92 284,70 316,84 348,53 375,65 408,39 440,49 470,24 520,11"/><circle id="market-point" cx="520" cy="11" r="5"/></svg>
+              <div class="dashboard-footer"><span><i class="ai-dot">✦</i> Natural language insights</span><span>DEMO DATA</span></div>
+            </div><span class="visual-footnote">LIVE-DATA PIPELINE / DEMONSTRATION GRAPHIC</span>
           </div>
-          <div class="project-info"><div class="project-upper"><div><span class="project-type">AI / FULL-STACK</span><h3>MarketMind AI</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div><p>An AI-assisted market analysis tool combining live financial data, historical tracking through Google Sheets, and natural-language insights powered by DeepSeek.</p><div class="project-bottom"><div class="tag-row"><span>Python</span><span>Flask</span><span>Google Sheets API</span><span>DeepSeek</span></div><a href="https://github.com/seankimh/MarketMindAI_V1" class="project-link" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a></div></div>
+          <div class="card-content"><div class="card-title-row"><div><span class="card-eyebrow">AI + DATA ENGINEERING</span><h3>MarketMind AI</h3></div><span class="card-number">001</span></div><p>An AI-assisted market analysis tool that combines GoogleFinance, historical tracking in Google Sheets, and DeepSeek-powered natural-language insights.</p><div class="card-tags"><span>Google Sheets API</span><span>DeepSeek</span><span>Python</span></div><a class="card-link" href="https://github.com/seankimh/MarketMindAI_V1" target="_blank" rel="noopener noreferrer">Explore the code <span aria-hidden="true">↗</span></a></div>
         </article>
-
-        <article class="project-card project-feature reveal" data-category="games">
-          <div class="project-visual tetra-visual">
-            <div class="tetra-lines"></div><span class="visual-topline">TETRAVIOLENCE / AUDIO-REACTIVE COMBAT</span>
-            <div class="tetra-stage" aria-hidden="true"><div class="tetra-circle circle-large"></div><div class="tetra-circle circle-small"></div><div class="tetra-flare flare-a"></div><div class="tetra-flare flare-b"></div><div class="tetra-flare flare-c"></div><div class="tetra-core">✳</div></div>
-            <div class="tetra-equalizer" aria-hidden="true"><i style="--h:27%"></i><i style="--h:46%"></i><i style="--h:68%"></i><i style="--h:39%"></i><i style="--h:79%"></i><i style="--h:98%"></i><i style="--h:57%"></i><i style="--h:35%"></i><i style="--h:83%"></i><i style="--h:63%"></i><i style="--h:31%"></i><i style="--h:53%"></i><i style="--h:92%"></i><i style="--h:47%"></i><i style="--h:22%"></i><i style="--h:58%"></i><i style="--h:37%"></i><i style="--h:75%"></i><i style="--h:39%"></i><i style="--h:64%"></i></div>
-            <span class="tetra-caption">BEAT-SYNCED SYSTEMS</span><span class="visual-index">002 / GAME DEV</span>
+        <article class="project-card reveal" data-category="games" tabindex="-1">
+          <div class="card-visual tetra-visual" data-tilt>
+            <div class="visual-heading"><span><i class="visual-led purple"></i> TETRAVIOLENCE / RHYTHM ENGINE</span><span>02 / 04</span></div>
+            <div class="tetra-art" id="tetra-art"><div class="tetra-grid"></div><div class="tetra-ring outer-ring"></div><div class="tetra-ring mid-ring"></div><div class="tetra-ring inner-ring"></div><div class="tetra-portal"><span>✳</span></div><div class="laser laser-one"></div><div class="laser laser-two"></div><div class="laser laser-three"></div><div class="particle particle-a">✦</div><div class="particle particle-b">✦</div><div class="particle particle-c">✦</div></div>
+            <div class="tetra-overlay"><div class="audio-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><button type="button" id="pulse-toggle" class="demo-action" aria-pressed="false"><span id="pulse-icon">▶</span> <span id="pulse-label">Play visual pulse</span></button></div>
+            <span class="visual-footnote">BEAT-SYNCED COMBAT / VISUAL DEMO ONLY</span>
           </div>
-          <div class="project-info"><div class="project-upper"><div><span class="project-type">GAME DEVELOPMENT</span><h3>Tetraviolence</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div><p>A released rhythm-action survivor game. I engineered reusable enemy behaviors and synchronized swarm, beam, and bomber attack patterns to the music's beat.</p><div class="project-bottom"><div class="tag-row"><span>Unity</span><span>C#</span><span>Gameplay Systems</span></div><a href="https://ziou.itch.io/tetraviolence" class="project-link" target="_blank" rel="noopener noreferrer">View game <span aria-hidden="true">↗</span></a></div></div>
+          <div class="card-content"><div class="card-title-row"><div><span class="card-eyebrow">GAME DEVELOPMENT + SYSTEMS</span><h3>Tetraviolence</h3></div><span class="card-number">002</span></div><p>A released rhythm-action survivor game. I developed reusable Unity enemy systems and synchronized distinct attack patterns to the beat.</p><div class="card-tags"><span>Unity</span><span>C#</span><span>Enemy AI</span></div><a class="card-link" href="https://ziou.itch.io/tetraviolence" target="_blank" rel="noopener noreferrer">View the released game <span aria-hidden="true">↗</span></a></div>
         </article>
-
-        <article class="project-card reveal" data-category="software games">
-          <div class="project-visual aquarium-visual">
-            <div class="sea-bubble bubble-1"></div><div class="sea-bubble bubble-2"></div><div class="sea-bubble bubble-3"></div><div class="sea-bubble bubble-4"></div>
-            <span class="visual-topline">DIGIQUARIUM / WEB3</span>
-            <svg class="fish-graphic" viewBox="0 0 520 285" role="img" aria-label="Stylized mintable fish token illustration">
-              <defs><linearGradient id="fishGradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7bffde"/><stop offset="1" stop-color="#30b5b4"/></linearGradient></defs>
-              <path d="M165 144 C130 111 116 83 97 76 C99 116 104 136 121 144 C105 156 98 180 101 214 C128 193 141 173 165 164 Z" fill="#45d2ce" opacity=".82"/>
-              <ellipse cx="286" cy="152" rx="137" ry="77" fill="url(#fishGradient)" />
-              <path d="M264 85 C273 52 300 45 334 54 L317 83" fill="#b9fff1" opacity=".65" />
-              <path d="M263 219 C280 233 305 241 317 221" fill="#60dbd2"/>
-              <path d="M182 159 Q286 203 394 155" fill="none" stroke="#067e87" stroke-opacity=".38" stroke-width="5"/>
-              <circle cx="347" cy="132" r="11" fill="#073c45"/><circle cx="350" cy="129" r="3.5" fill="white"/>
-              <circle cx="389" cy="166" r="4" fill="#0c7c82"/>
-              <path d="M214 138 Q239 107 261 117" fill="none" stroke="#057f82" stroke-width="5" stroke-linecap="round" opacity=".5"/>
-              <path d="M225 168 Q246 139 268 151" fill="none" stroke="#057f82" stroke-width="5" stroke-linecap="round" opacity=".5"/>
-            </svg>
-            <div class="aquarium-token"><span class="token-icon">⬡</span><span><b>TOKEN #001</b><small>MINTED ON ETHEREUM</small></span><span class="token-check">✓</span></div>
-            <span class="visual-index">003 / INTERACTIVE WEB</span>
+        <article class="project-card reveal" data-category="software games" tabindex="-1">
+          <div class="card-visual aqua-visual" data-tilt>
+            <div class="visual-heading"><span><i class="visual-led aqua"></i> DIGIQUARIUM / TOKEN STUDIO</span><span>03 / 04</span></div>
+            <div class="aquarium-world" id="aquarium-world"><div class="aqua-lines"></div><div class="bubble bubble-a"></div><div class="bubble bubble-b"></div><div class="bubble bubble-c"></div><div class="bubble bubble-d"></div><div class="bubble bubble-e"></div><svg class="fish-svg" viewBox="0 0 490 265" role="img" aria-label="Illustrated fish token that changes color when you select next palette"><defs><linearGradient id="fish-body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86ffe5"/><stop offset="1" stop-color="#23a8b4"/></linearGradient></defs><g class="fish-group"><path class="fish-tail" d="M150 136 Q98 81 84 93 Q91 128 112 139 Q92 158 89 201 Q118 192 154 160Z" fill="#3ae1ce"/><ellipse cx="262" cy="146" rx="123" ry="70" fill="url(#fish-body)"/><path d="M251 85 Q280 40 317 79" fill="#b5fff1" opacity=".66"/><path d="M255 211 Q280 228 310 213" fill="#30b1b8"/><path d="M151 147Q260 198 375 144" stroke="#067e96" opacity=".25" stroke-width="4" fill="none"/><circle cx="324" cy="134" r="9" fill="#06465e"/><circle cx="327" cy="131" r="3.1" fill="#fff"/><path d="M358 164 Q371 172 381 164" stroke="#037985" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M208 125Q228 104 247 118 M203 152Q223 133 249 143" fill="none" stroke="#08868b" stroke-width="4" opacity=".45" stroke-linecap="round"/></g></svg></div>
+            <div class="aquarium-overlay"><span class="token-chip"><span>⬡</span> FISH TOKEN <b id="fish-token">/ 01</b></span><button type="button" class="demo-action aqua-action" id="fish-button">Change palette <span aria-hidden="true">↻</span></button></div>
+            <span class="visual-footnote">ETHEREUM EDUCATION / ILLUSTRATIVE FISH</span>
           </div>
-          <div class="project-info"><div class="project-upper"><div><span class="project-type">WEB3 / FULL-STACK</span><h3>DigiQuarium</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div><p>An interactive Ethereum education project where users mint personalized fish tokens and explore blockchain transactions through a visual interface.</p><div class="project-bottom"><div class="tag-row"><span>Solidity</span><span>Node.js</span><span>Web3.js</span><span>MetaMask</span></div><div class="project-links"><a href="https://github.com/seankimh/DigiQuarium" class="project-link" target="_blank" rel="noopener noreferrer">Code ↗</a><a href="https://digiquarium.netlify.app/" class="project-link" target="_blank" rel="noopener noreferrer">Demo ↗</a></div></div></div>
+          <div class="card-content"><div class="card-title-row"><div><span class="card-eyebrow">WEB3 + CREATIVE CODING</span><h3>DigiQuarium</h3></div><span class="card-number">003</span></div><p>A visual, educational Ethereum experience that lets users mint personalized fish tokens using smart contracts and Web3 integrations.</p><div class="card-tags"><span>Solidity</span><span>Node.js</span><span>Web3.js</span><span>MetaMask</span></div><div class="card-link-row"><a class="card-link" href="https://digiquarium.netlify.app/" target="_blank" rel="noopener noreferrer">View demo <span aria-hidden="true">↗</span></a><a class="card-link secondary-link" href="https://github.com/seankimh/DigiQuarium" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
         </article>
-
-        <article class="project-card reveal" data-category="software">
-          <div class="project-visual puricom-visual">
-            <span class="visual-topline">PURICOM BOT / MODERATION</span>
-            <div class="chat-ui"><div class="chat-ui-header"><div class="chat-hash">#</div><strong>server-moderation</strong><span>● &nbsp; ACTIVE</span></div><div class="chat-line"><div class="avatar av-one">U</div><div class="chat-content"><b>community_member</b><div class="chat-rect r-one"></div><div class="chat-rect r-two"></div></div></div><div class="chat-action"><span class="shield">◆</span><div><strong>Puricom Bot</strong><p>Message flagged and filtered automatically.</p></div><span class="moderated">RESOLVED</span></div><div class="chat-line secondary-chat"><div class="avatar av-two">M</div><div class="chat-content"><b>moderator</b><div class="chat-rect r-three"></div></div></div></div>
-            <span class="visual-index">004 / AUTOMATION</span>
+        <article class="project-card reveal" data-category="software" tabindex="-1">
+          <div class="card-visual puricom-visual" data-tilt>
+            <div class="visual-heading"><span><i class="visual-led amber"></i> PURICOM / MODERATION CONSOLE</span><span>04 / 04</span></div>
+            <div class="moderation-window" id="moderation-window"><div class="mod-top"><div><b>#</b> community-chat</div><span><i></i> BOT ONLINE</span></div><div class="mod-message"><div class="mod-avatar">U</div><div class="mod-message-body"><strong>sample_user <span>12:42 PM</span></strong><p id="moderation-message">Sample message pending an automated policy check.</p></div></div><div class="mod-event"><div class="mod-event-icon">◆</div><div><strong>Puricom Bot</strong><p id="moderation-result">Ready to review a sample message.</p></div><span class="mod-label" id="moderation-label">STANDBY</span></div></div>
+            <div class="puricom-control"><span><i class="shield-symbol">⬡</i> AUTOMATED MODERATION</span><button type="button" class="demo-action" id="moderation-button">Run demo <span aria-hidden="true">→</span></button></div>
+            <span class="visual-footnote">DISCORD AUTOMATION / SIMULATED INTERACTION</span>
           </div>
-          <div class="project-info"><div class="project-upper"><div><span class="project-type">AUTOMATION / CLOUD</span><h3>Puricom Bot</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div><p>An AWS-hosted Discord moderation bot using JavaScript and automated message filtering to help communities manage inappropriate content.</p><div class="project-bottom"><div class="tag-row"><span>JavaScript</span><span>Discord API</span><span>AWS</span></div><a href="https://github.com/seankimh/PuricomBot" class="project-link" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a></div></div>
+          <div class="card-content"><div class="card-title-row"><div><span class="card-eyebrow">CLOUD + AUTOMATION</span><h3>Puricom Bot</h3></div><span class="card-number">004</span></div><p>An AWS-hosted Discord moderation bot using JavaScript and automated message filtering to help communities manage inappropriate content.</p><div class="card-tags"><span>JavaScript</span><span>Discord API</span><span>AWS</span></div><a class="card-link" href="https://github.com/seankimh/PuricomBot" target="_blank" rel="noopener noreferrer">Explore the code <span aria-hidden="true">↗</span></a></div>
         </article>
       </div>
-      <p class="other-projects reveal">Curious about the rest? <a href="https://github.com/seankimh?tab=repositories" target="_blank" rel="noopener noreferrer">Browse all GitHub repositories <span aria-hidden="true">↗</span></a></p>
+      <div class="all-work reveal"><span>MORE EXPERIMENTS & IDEAS IN PROGRESS</span><a href="https://github.com/seankimh?tab=repositories" target="_blank" rel="noopener noreferrer">Explore all GitHub repositories <span aria-hidden="true">↗</span></a></div>
     </section>
 
-    <section class="section experience-section" id="experience" aria-labelledby="experience-heading">
-      <div class="shell experience-layout"><div class="experience-left reveal"><div class="section-label"><span class="section-number">02</span><span class="rule"></span> EXPERIENCE</div><h2 id="experience-heading">From ideas<br />to <em>impact.</em></h2><p>Working across engineering, product, and AI has taught me to connect technical decisions with the people using what I build.</p><a href="assets/Sean_Kim_Resume.pdf" class="underlined-link" target="_blank" rel="noopener">Download full resume <span aria-hidden="true">↗</span></a></div>
-        <div class="experience-list">
-          <article class="experience-item reveal"><div class="xp-meta"><span>JUN — AUG 2026</span><span>NEW YORK, NY</span></div><h3>AI Developer — Enterprise Identity & Security</h3><p class="xp-company">PVH Corp.</p><p>Built Python and PowerShell automations for SaaS license analysis and access reviews, including an OpenAI-powered tool for identifying inactive subscriptions. Also developed a React retail-personalization prototype.</p><div class="tag-row"><span>Python</span><span>PowerShell</span><span>OpenAI API</span><span>React</span></div></article>
-          <article class="experience-item reveal"><div class="xp-meta"><span>JAN — MAY 2026</span><span>PRODUCT + ENGINEERING</span></div><h3>AI-Native Builder / Product Manager</h3><p class="xp-company">fAIshion.AI</p><p>Explored AI-powered virtual wardrobe experiences, contributed to affiliate API and database integration work, and collaborated with engineers on feature research and technical direction.</p><div class="tag-row"><span>Product</span><span>APIs</span><span>Databases</span></div></article>
-          <article class="experience-item reveal"><div class="xp-meta"><span>JUN — AUG 2025</span><span>SAN JOSE, CA</span></div><h3>AI Software Engineering Intern</h3><p class="xp-company">Envision AI</p><p>Integrated pretrained computer-vision models into a refrigerator inventory application, improved recognition under varying image conditions, and connected detected ingredients to recipe recommendations.</p><div class="tag-row"><span>YOLOv8</span><span>OpenCV</span><span>TensorFlow</span></div></article>
-        </div></div>
-    </section>
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title"><div class="container experience-grid"><div class="experience-intro reveal"><div class="section-kicker"><span class="section-count">02 / PATH</span><span class="kicker-rule"></span><span>WHERE I'VE WORKED</span></div><h2 id="experience-title">From concept<br>to <span class="serif-em">impact.</span></h2><p>I've worked across software engineering, AI, and product, from enterprise automation to early-stage experiments.</p><a class="text-arrow" href="assets/Sean_Kim_Resume.pdf" target="_blank" rel="noopener">Read the full résumé <span aria-hidden="true">↗</span></a><div class="experience-ascii" aria-hidden="true">&lt; build something useful /&gt;</div></div><div class="timeline">
+      <article class="timeline-item reveal"><div class="timeline-axis"><span class="timeline-circle"></span></div><div class="timeline-main"><div class="timeline-meta"><span>SUMMER 2026</span><span>NEW YORK, NY</span></div><h3>AI Developer <span>— Enterprise Identity & Security</span></h3><p class="timeline-company">PVH Corp.</p><p>Developed OpenAI-powered Python and PowerShell workflows for SaaS license and access reviews. Built a React prototype exploring AI-powered retail personalization.</p><div class="timeline-tags"><span>Python</span><span>PowerShell</span><span>OpenAI API</span><span>React</span></div></div></article>
+      <article class="timeline-item reveal"><div class="timeline-axis"><span class="timeline-circle"></span></div><div class="timeline-main"><div class="timeline-meta"><span>JAN — MAY 2026</span><span>AI + PRODUCT</span></div><h3>AI-Native Builder <span>/ Product Manager</span></h3><p class="timeline-company">fAIshion.AI</p><p>Researched AI wardrobe and fit experiences, worked on affiliate-commerce API and database integrations, and collaborated on technical product direction.</p><div class="timeline-tags"><span>Product</span><span>APIs</span><span>Databases</span></div></div></article>
+      <article class="timeline-item reveal"><div class="timeline-axis"><span class="timeline-circle"></span></div><div class="timeline-main"><div class="timeline-meta"><span>SUMMER 2025</span><span>SAN JOSE, CA</span></div><h3>AI Software Engineering Intern</h3><p class="timeline-company">Envision AI</p><p>Integrated pretrained YOLOv8, OpenCV, and TensorFlow components into a refrigerator inventory app and connected detections to recipe recommendations.</p><div class="timeline-tags"><span>YOLOv8</span><span>OpenCV</span><span>TensorFlow</span></div></div></article>
+    </div></div></section>
 
-    <section class="section shell about-section" id="about" aria-labelledby="about-heading"><div class="section-intro reveal"><div class="section-label"><span class="section-number">03</span><span class="rule"></span> ABOUT + TOOLKIT</div><div class="section-heading-row"><h2 id="about-heading">Two disciplines.<br /><em>One mindset.</em></h2><p>I study Computer Science (B.A.) and Game Design (B.F.A.) at New York University, graduating in May 2027.</p></div></div>
-      <div class="about-grid"><div class="about-card about-story reveal"><div class="about-card-number">A / THE APPROACH</div><p>I like the space where <span>technical depth</span> meets <span>creative problem-solving</span>. Whether it's automating tedious workflows or tuning a game's moment-to-moment feel, I care about building things that are useful, intuitive, and enjoyable.</p><div class="about-mark">↗</div></div>
-        <div class="about-card about-skills reveal"><div class="about-card-number">B / TECHNICAL TOOLKIT</div><div class="skill-group"><h3>Languages</h3><p>Python · Java · JavaScript · C++ · C# · SQL · Solidity</p></div><div class="skill-group"><h3>Frameworks + platforms</h3><p>React · Node.js · Express · Flask · Unity · Web3.js</p></div><div class="skill-group"><h3>AI + cloud</h3><p>OpenAI API · DeepSeek · YOLOv8 · OpenCV · TensorFlow · AWS · Azure · GCP</p></div><div class="skill-group"><h3>Tools + data</h3><p>Git · GitLab · REST APIs · Google Sheets API · MongoDB · PostgreSQL</p></div></div>
-      </div>
-    </section>
+    <section class="section container about-section" id="about" aria-labelledby="about-title"><div class="section-kicker reveal"><span class="section-count">03 / ABOUT</span><span class="kicker-rule"></span><span>THE PERSON BEHIND THE PROJECTS</span></div><div class="section-heading reveal"><div><h2 id="about-title">Logic meets <span class="serif-em">imagination.</span></h2></div><p>Two disciplines, one approach: make complex things understandable, useful, and genuinely interesting.</p></div><div class="about-grid"><div class="about-story reveal"><span class="about-topline">A LITTLE ABOUT ME <span>✳</span></span><p>I'm pursuing a <strong>B.A. in Computer Science</strong> and a <strong>B.F.A. in Game Design</strong> at New York University, graduating in May 2027.</p><p>I like the intersection of rigorous engineering and creative exploration — whether that means simplifying an internal workflow or making a game mechanic feel just right.</p><div class="about-bottom"><span>NEW YORK UNIVERSITY</span><span>EST. CLASS OF '27 ↗</span></div></div><div class="toolbox reveal"><div class="toolbox-heading"><span>MY TOOLBOX</span><span>SELECT A DISCIPLINE ↘</span></div><div class="toolbox-tabs" role="tablist" aria-label="Skills by discipline"><button type="button" role="tab" id="skill-tab-build" aria-controls="skill-panel" aria-selected="true" tabindex="0" data-skill="build">01 / BUILD</button><button type="button" role="tab" id="skill-tab-ai" aria-controls="skill-panel" aria-selected="false" tabindex="-1" data-skill="ai">02 / INTELLIGENCE</button><button type="button" role="tab" id="skill-tab-play" aria-controls="skill-panel" aria-selected="false" tabindex="-1" data-skill="play">03 / PLAY</button></div><div class="toolbox-content" id="skill-panel" role="tabpanel" aria-labelledby="skill-tab-build"><div class="toolbox-icon" id="toolbox-icon">⌘</div><div><span class="toolbox-label" id="toolbox-label">SOFTWARE ENGINEERING</span><h3 id="toolbox-title">Building the foundation.</h3><p id="toolbox-desc">Programming, web applications, APIs, and backend systems.</p></div></div><div class="skill-chips" id="skill-chips"><span>Python</span><span>Java</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Express</span><span>SQL</span><span>MongoDB</span><span>PostgreSQL</span></div></div></div></section>
 
-    <section class="contact-section" id="contact" aria-labelledby="contact-heading"><div class="shell contact-inner"><div class="contact-star" aria-hidden="true">✳</div><div class="section-label"><span class="section-number">04</span><span class="rule"></span> GET IN TOUCH</div><h2 id="contact-heading">Let's make something <em>great.</em></h2><p>I'm interested in early-career software engineering opportunities and teams building ambitious products. Have a role, project, or interesting idea? I'd love to connect.</p><a class="contact-email" href="mailto:seankim0915@gmail.com">seankim0915@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-social"><a href="https://github.com/seankimh" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/sean-kim-2b757a239" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="assets/Sean_Kim_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></div></div></section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-container"><div class="contact-art" aria-hidden="true"><div class="contact-ring ring-a"></div><div class="contact-ring ring-b"></div><span>✳</span></div><div class="section-kicker"><span class="section-count">04 / CONNECT</span><span class="kicker-rule"></span><span>WHAT'S NEXT?</span></div><h2 id="contact-title">Let's build something<br><span class="contact-italic">worth making.</span></h2><p>I'm interested in early-career software engineering roles and teams working on ambitious, meaningful ideas. Have something in mind? I'd love to talk.</p><div class="contact-actions"><a href="mailto:seankim0915@gmail.com" class="contact-primary">Say hello <span aria-hidden="true">↗</span></a><button type="button" id="copy-email" class="copy-email" aria-label="Copy email address"><span id="copy-label">Copy email</span> <span aria-hidden="true">⧉</span></button></div><a class="email-display" href="mailto:seankim0915@gmail.com">seankim0915@gmail.com</a><div class="contact-links"><a href="https://github.com/seankimh" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/sean-kim-2b757a239" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="assets/Sean_Kim_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a></div></div></section>
   </main>
-  <footer class="site-footer"><div class="shell footer-inner"><a href="#top" class="wordmark footer-mark" aria-label="Back to top"><span class="wordmark-mark">SK</span><span class="wordmark-dot">.</span></a><span>© <span id="year">2026</span> Sean Kim. Built with intention.</span><a href="#top" class="back-to-top">BACK TO TOP ↑</a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#top" aria-label="Back to top"><span class="brand-symbol">S<span>/</span>K</span></a><span>© <span id="year">2026</span> SEAN KIM <span class="footer-sep">/</span> DESIGNED & BUILT WITH CURIOSITY.</span><a href="#top">BACK TO TOP ↑</a></div></footer>
 </body>
 </html>
